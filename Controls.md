@@ -19,4 +19,4 @@
 
 4. LT & RT ( To go up & Down )
 
-5. LB & RT ( To Go Left & Right In Sliders )
+5. LB & RB ( To Go Left & Right In Sliders )
